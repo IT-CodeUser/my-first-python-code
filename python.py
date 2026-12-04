@@ -10,3 +10,7 @@ print(num)
 
 print("we better be better in for days to make meet ends")
 print("well ,is this a rap game for a beat game")
+
+print("we must take back the power")
+print("including ending racism and facism")
+print("we must take back the force")
