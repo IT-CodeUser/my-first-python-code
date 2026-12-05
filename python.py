@@ -14,3 +14,11 @@ print("well ,is this a rap game for a beat game")
 print("we must take back the power")
 print("including ending racism and facism")
 print("we must take back the force")
+
+def greet():
+    print('Hello World!')
+
+# call the function
+greet()
+
+print('Outside function')
