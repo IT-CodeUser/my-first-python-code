@@ -18,7 +18,9 @@ print("we must take back the force")
 def greet():
     print('Hello World!')
 
-# call the function
 greet()
 
-print('Outside function')
+def greet ():
+    print("Hello world")
+ 
+greet()
