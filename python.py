@@ -24,3 +24,6 @@ def greet ():
     print("Hello world")
  
 greet()
+
+Print("make time for money")
+Print("make time for money")
