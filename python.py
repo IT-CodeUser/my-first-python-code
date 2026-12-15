@@ -27,3 +27,5 @@ greet()
 
 Print("make time for money")
 Print("make time for money")
+print(",make time to bring money")
+print(",make time to bring money")
